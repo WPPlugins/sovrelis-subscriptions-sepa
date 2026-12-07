@@ -1,0 +1,59 @@
+.sovrelis-sepa-mandate-box {
+	margin: 16px 0;
+	padding: 14px 16px;
+	background: #f8fafc;
+	border: 1px solid #cbd5e1;
+	border-left: 4px solid #0f172a;
+	border-radius: 4px;
+	font-size: 13.5px;
+	line-height: 1.5;
+	color: #1e293b;
+}
+
+.sovrelis-sepa-mandate-title {
+	margin: 0 0 8px;
+	font-size: 14.5px;
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.sovrelis-sepa-mandate-schedule {
+	margin: 0 0 10px 18px;
+	padding: 0;
+}
+
+.sovrelis-sepa-mandate-schedule li {
+	margin-bottom: 4px;
+	font-weight: 500;
+}
+
+.sovrelis-sepa-mandate-legal {
+	margin: 0 0 12px;
+	font-size: 12.5px;
+	color: #475569;
+}
+
+.sovrelis-sepa-mandate-checkbox-label {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	cursor: pointer;
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.sovrelis-sepa-mandate-checkbox-label input[type="checkbox"] {
+	margin-top: 3px;
+	flex-shrink: 0;
+}
+
+.sovrelis-sepa-mandate-error {
+	margin-top: 8px;
+	padding: 6px 10px;
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+	border-radius: 3px;
+	color: #b91c1c;
+	font-size: 12.5px;
+	font-weight: 500;
+}
